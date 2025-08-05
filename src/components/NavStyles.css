@@ -1,0 +1,32 @@
+nav a {
+  transform: none;
+  text-align: center;
+  padding: 8px;
+  border-radius: 5px 5px 0 0;
+  text-decoration: none;
+  transition-duration: 0.25s;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+  nav a.selected {
+    background-color: #ffffff;
+    color: #121212;
+  }
+}
+
+/* Styles for light mode */
+@media (prefers-color-scheme: light) {
+  nav a.selected {
+    background-color: #121212;
+    color: #ffffff;
+  }
+}

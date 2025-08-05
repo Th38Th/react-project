@@ -1,0 +1,14 @@
+@media (prefers-color-scheme: dark) {
+  .base-icon {
+    fill: #121212;
+    stroke: #ffffff;
+  }
+}
+
+/* Styles for light mode */
+@media (prefers-color-scheme: light) {
+  .base-icon {
+    fill: #ffffff;
+    stroke: #000000;
+  }
+}

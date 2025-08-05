@@ -1,0 +1,74 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Welcome to Our Blog",
+      "content": "This is the first post on our brand-new blog. Stay tuned for updates!",
+      "likes": [],
+      "comments": []
+    },
+    {
+      "id": 2,
+      "title": "How to Stay Productive",
+      "content": "Productivity starts with setting goals and eliminating distractions. Here are five tips to get started.",
+      "likes": [],
+      "comments": []
+    },
+    {
+      "id": 3,
+      "title": "The Future of AI",
+      "content": "Artificial Intelligence is transforming industries. Learn how it might shape your career.",
+      "likes": [],
+      "comments": []
+    },
+    {
+      "id": 4,
+      "title": "Top 10 Travel Destinations",
+      "content": "Explore the most beautiful places to visit this year, from Iceland to Bali.",
+      "likes": [],
+      "comments": []
+    },
+    {
+      "id": 5,
+      "title": "Healthy Eating on a Budget",
+      "content": "Eating healthy doesn’t have to be expensive. Try these budget-friendly meal ideas.",
+      "likes": [],
+      "comments": []
+    },
+    {
+      "id": 6,
+      "title": "Beginner’s Guide to Investing",
+      "content": "Want to grow your wealth? Here’s how to start investing with just $100.",
+      "likes": [],
+      "comments": []
+    },
+    {
+      "id": 7,
+      "title": "Daily Meditation Benefits",
+      "content": "Regular meditation can improve focus, reduce stress, and enhance well-being.",
+      "likes": [],
+      "comments": []
+    },
+    {
+      "id": 8,
+      "title": "Understanding Climate Change",
+      "content": "Climate change affects us all. Here’s what you need to know and how you can help.",
+      "likes": [],
+      "comments": []
+    },
+    {
+      "id": 9,
+      "title": "Mastering Remote Work",
+      "content": "Working from home is here to stay. Discover how to stay productive and balanced.",
+      "likes": [],
+      "comments": []
+    },
+    {
+      "id": 10,
+      "title": "Learning a New Language Fast",
+      "content": "Want to learn a language quickly? These techniques will help you get fluent faster.",
+      "likes": [],
+      "comments": []
+    }
+  ]
+}

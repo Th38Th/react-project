@@ -1,0 +1,70 @@
+.App {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  text-align: center;
+}
+
+input[type="text"],
+textarea {
+  border: none;
+  appearance: none;
+  width: 100%;
+  overflow: scroll;
+}
+
+input[type="text"]:focus {
+  outline-style: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  body,
+  a {
+    background-color: #121212;
+    color: #ffffff;
+  }
+
+  input[type="text"],
+  textarea {
+    background-color: black;
+    color: white;
+  }
+  input::placeholder {
+    color: white;
+  }
+  .base-box {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid white;
+    background-color: #121212;
+    border-radius: 16px;
+    padding: 8px;
+    margin: 8px;
+  }
+}
+
+/* Styles for light mode */
+@media (prefers-color-scheme: light) {
+  body,
+  a {
+    background-color: #ffffff;
+    color: #000000;
+  }
+
+  input[type="text"],
+  textarea {
+    background-color: white;
+    color: black;
+  }
+  input::placeholder {
+    color: black;
+  }
+
+  .base-box {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #cecece;
+    background-color: whitesmoke;
+    border-radius: 16px;
+    padding: 8px;
+    margin: 8px;
+  }
+}

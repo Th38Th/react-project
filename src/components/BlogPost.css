@@ -1,0 +1,106 @@
+article.blog-post h2 {
+  text-align: start;
+}
+
+article.blog-post .post-content {
+  text-align: start;
+}
+
+.post-footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+}
+
+.post-footer-card {
+  user-select: none;
+  padding: 8px;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  align-self: flex-end;
+  gap: 8px;
+}
+
+.post-comment {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+
+.new-comm {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-grow: 1;
+}
+
+.new-comm button {
+  border-radius: 8px;
+}
+
+.post-footer-card {
+  display: flex;
+  flex-direction: row;
+  appearance: none;
+  border: none;
+  background: none;
+  color: transparent;
+  transition-duration: 0.2s;
+}
+
+button.post-footer-card {
+  cursor: pointer;
+}
+
+.post-likes svg {
+  transition-duration: 0.1s;
+}
+.post-likes.liked svg {
+  fill: red;
+}
+
+.post-comms {
+  padding: 8px;
+  transition-duration: 0.2s;
+}
+
+textarea {
+  overflow-x: hidden;
+}
+
+@media (prefers-color-scheme: dark) {
+  .post-footer-card:hover {
+    color: black;
+    background-color: white;
+    transition-duration: 0.1s;
+  }
+  .post-footer-card {
+    color: white;
+  }
+  .post-comms.toggled-on {
+    border-color: black;
+    background-color: white;
+    color: black;
+    fill: white;
+    stroke: black;
+  }
+}
+@media (prefers-color-scheme: light) {
+  .post-footer-card:hover {
+    color: white;
+    background-color: black;
+    transition-duration: 0.1s;
+  }
+  .post-footer-card {
+    color: black;
+  }
+  .post-comms.toggled-on {
+    border-color: white;
+    background-color: black;
+    color: white;
+    fill: black;
+    stroke: white;
+  }
+}
